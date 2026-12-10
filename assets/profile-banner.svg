@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title">
+  <title id="title">rost956 · Software Developer</title>
+  <defs>
+    <linearGradient id="board" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101d2c"/>
+      <stop offset="1" stop-color="#18393d"/>
+    </linearGradient>
+    <pattern id="pins" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#a0d5c9" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="224" rx="16" fill="url(#board)"/>
+  <rect width="960" height="224" rx="16" fill="url(#pins)"/>
+  <g fill="none" stroke="#79c5b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path opacity=".55" d="M506 42h82l46 46h82m-180 30h57l18-18h105m-146 67h38l43-43h65m-74 76 52-52h22"/>
+    <path opacity=".75" d="M812 88h28l46-46h44m-118 58h52l21-21h23m-96 45h43l36 36h39m-118-12h18l43 43h34"/>
+    <path opacity=".45" d="M748 63V45l-21-21m45 39V18m-24 143v26l-18 18m42-44v40"/>
+    <rect x="716" y="63" width="96" height="98" rx="9" fill="#172e33"/>
+    <rect x="725" y="72" width="78" height="80" rx="5" stroke-opacity=".35"/>
+    <path d="m752 100-12 12 12 12m24-24 12 12-12 12m-15 3 7-30" stroke="#ace9d7" stroke-width="3"/>
+  </g>
+  <g fill="#f0bd83">
+    <circle cx="506" cy="42" r="3"/><circle cx="536" cy="118" r="3"/><circle cx="570" cy="167" r="3"/>
+    <circle cx="930" cy="42" r="3"/><circle cx="908" cy="79" r="3"/><circle cx="930" cy="160" r="3"/>
+  </g>
+  <g font-family="Verdana, sans-serif">
+    <text x="52" y="116" font-size="76" font-weight="bold" letter-spacing="-3" fill="#effaf4">rost956</text>
+    <text x="56" y="160" font-size="26" fill="#ace9d7">Software Developer</text>
+  </g>
+</svg>

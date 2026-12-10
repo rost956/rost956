@@ -1,113 +1,24 @@
-<div align="center">
+# ![rost956 · Software Developer](./assets/profile-banner.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=rost956&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+I build backend services and work on the systems beneath them, from database design and message brokers to Linux tooling and low-level programming.
 
-# Software Developer
+## Selected projects
 
-Python • Go • C++ • C • Assembly • Django • PostgreSQL • Kafka • Docker • Linux
+| Project | What it does |
+| --- | --- |
+| [**GitHub CI Tray**](https://github.com/rost956/github-ci-tray) | Shows GitHub Actions status in the system tray on Linux and Windows. |
+| [**Home OS**](https://github.com/rost956/home-os) | Helps a household plan meals, track spending and keep a shared calendar. |
+| [**Code Doc Agent**](https://github.com/rost956/code-doc-agent) | Lets you ask questions about a Python codebase and traces answers back to the code. |
 
-<br>
+## What I work with
 
-<img src="https://skillicons.dev/icons?i=python,go,cpp,c,django,postgres,kafka,docker,linux,git,bash,vscode&theme=dark" />
+| Area | Languages and tools |
+| --- | --- |
+| Backend services | Python · Go · Django |
+| Databases and messaging | SQL · PostgreSQL · Apache Kafka |
+| Systems programming | C · C++ · Assembly |
+| Infrastructure and development | Docker · Linux · Git · Bash · VS Code |
 
-<br>
+### Embedded systems
 
-<img src="https://img.shields.io/badge/Assembly-111827?style=for-the-badge&logoColor=white" />
-
-</div>
-
----
-
-## About
-
-I work with backend development, databases, system programming, low-level software and development infrastructure.
-
-My main stack includes Python, Go, C++, C, Assembly, Django, PostgreSQL, Kafka, Docker and Linux-based development tools.
-
----
-
-## Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,go,cpp,c&theme=dark" />
-</p>
-
-- Python
-- Go
-- C++
-- C
-- Assembly
-- SQL
-
----
-
-## Backend, Databases & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,postgres,kafka,docker&theme=dark" />
-</p>
-
-- Django
-- PostgreSQL
-- Apache Kafka
-- Docker
-
----
-
-## Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,bash,vscode&theme=dark" />
-</p>
-
-- Linux
-- Git
-- Bash
-- VS Code
-
----
-
-## Additional Experience
-
-- Arduino
-- PIC microcontrollers
-- MIK32
-- KiCad
-- EasyEDA
-
----
-
-## Focus Areas
-
-```txt
-Backend Development
-System Programming
-Database Design
-Low-Level Development
-Software Architecture
-Infrastructure & Containers
-Message Brokers
-```
-
----
-
-## Profile
-
-```txt
-Software stack:
-Python / Go / C++ / C / Assembly / SQL
-
-Backend:
-Django / PostgreSQL / Kafka / Docker
-
-Tools:
-Linux / Git / Bash / VS Code
-```
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=2&section=footer" />
-
-</div>
+I also work with Arduino, PIC microcontrollers and MIK32, and use KiCad and EasyEDA for circuit design.
